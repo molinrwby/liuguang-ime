@@ -1,0 +1,27 @@
+# Build outputs
+build/
+out/
+bin/
+lib/
+
+# Third-party downloaded binaries & dictionaries
+third_party/
+
+# MSVC / CMake artifacts
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.dll
+*.exe
+CMakeCache.txt
+CMakeFiles/
+
+# IDE / OS / scratch files
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+新建 文本文档.txt

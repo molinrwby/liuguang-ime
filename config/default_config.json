@@ -1,0 +1,74 @@
+{
+  "name": "流光蓝紫",
+  "codename": "LiuguangIME",
+  "version": "0.1.0",
+  "engine": {
+    "provider": "rime",
+    "schema": "rime_ice",
+    "mixed_en_cn": true,
+    "rime_dll_dir": "third_party/librime/dist/lib",
+    "rime_user_dir": "third_party/rime_ice"
+  },
+  "hotkeys": {
+    "toggle_en_cn": ["Shift", "CapsLock", "Ctrl+Space"],
+    "system_switch_note": "Win+Space is handled natively by Windows TSF framework"
+  },
+  "app_rules": {
+    "default_english": [
+      "Code.exe",
+      "WindowsTerminal.exe",
+      "powershell.exe",
+      "pwsh.exe",
+      "cmd.exe",
+      "devenv.exe",
+      "idea64.exe",
+      "pycharm64.exe",
+      "clion64.exe",
+      "rider64.exe",
+      "cursor.exe"
+    ],
+    "default_chinese": [
+      "WeChat.exe",
+      "Weixin.exe",
+      "QQ.exe",
+      "DingTalk.exe",
+      "Feishu.exe",
+      "WINWORD.EXE",
+      "wps.exe",
+      "Notion.exe"
+    ]
+  },
+  "game_guard": {
+    "enabled": true,
+    "auto_detect_fullscreen": true,
+    "disable_shift_toggle_in_game": true,
+    "pause_fx_in_game": true,
+    "extra_game_processes": [
+      "ffxiv_dx11.exe",
+      "YuanShen.exe",
+      "StarRail.exe",
+      "cs2.exe",
+      "VALORANT-Win64-Shipping.exe"
+    ]
+  },
+  "ui": {
+    "renderer": "d2d_liuguang",
+    "layout": "horizontal",
+    "border_mode": "left_bottom_l",
+    "left_border_px": 1.5,
+    "bottom_border_px": 1.0,
+    "flow_palette": "blue_purple_soft",
+    "flow_speed": 0.28,
+    "theme_mode": "auto",
+    "dark_apps": [],
+    "light_apps": []
+  },
+  "caret_fx": {
+    "enabled": true,
+    "type": "smear_4corner",
+    "preset": "smooth",
+    "lead_stiffness": 56.0,
+    "trail_stiffness": 14.5,
+    "skew": 0.18
+  }
+}
